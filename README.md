@@ -11,6 +11,8 @@ As informações coletadas são processadas, organizadas e transformadas em uma 
 
 Além disso, o agente foi programado para funcionar em **horários específicos**, garantindo uma automação completa — da coleta de dados até o envio final da newsletter, sem precisar de intervenção manual.  
 
+![Agente rodando](./Agente_rodando.png)
+
 ---
 
 ## 🧩 Tecnologias Utilizadas  
@@ -31,7 +33,16 @@ Durante o desenvolvimento, trabalhei com:
 2. Processamento e formatação de informações em formato de newsletter;  
 3. Envio de e-mails personalizados usando Python;  
 4. Agendamento de tarefas para execução autônoma;  
-5. Adaptação do agente para diferentes temas e nichos.  
+5. Adaptação do agente para diferentes temas e nichos.
+
+---
+
+## 📰 Exemplos de Newsletter  
+
+Abaixo, alguns exemplos das newsletters geradas automaticamente pelo agente:  
+
+![Newsletter exemplo 1](./Newsletter_01.png)  
+![Newsletter exemplo 2](./Newsletter_02.png)  
 
 ---
 
